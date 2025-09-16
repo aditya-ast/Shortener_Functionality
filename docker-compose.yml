@@ -1,0 +1,9 @@
+services:
+  postgres:
+    image: postgres
+    environment:
+      POSTGRES_DB: urlShortenerDB
+      POSTGRES_USER: urlShortenerUser
+      POSTGRES_PASSWORD: urlShortener123
+    ports:
+      - 5432:5432
